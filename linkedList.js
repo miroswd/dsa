@@ -1,3 +1,7 @@
+/**
+A linked list is a data structure where each node stores a value and a reference to the next node, and in a doubly linked list, also to the previous node.
+Unlike arrays, elements are not stored contiguously in memory, which allows efficient insertions and removals but makes random access slower.
+*/
 class Node {
     constructor(value) {
         this.value = value;
